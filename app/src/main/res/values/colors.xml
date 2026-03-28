@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android Studio Dark Theme Colors -->
+    <color name="editor_background">#2B2B2B</color>
+    <color name="editor_text">#A9B7C6</color>
+    <color name="editor_keyword">#CC7832</color>
+    <color name="editor_string">#6A8759</color>
+    <color name="editor_number">#6897BB</color>
+    <color name="editor_comment">#808080</color>
+    <color name="editor_annotation">#BBB529</color>
+    <color name="editor_type">#FFC66D</color>
+    <color name="editor_function">#FFC66D</color>
+    <color name="editor_error_underline">#FF0000</color>
+    <color name="editor_line_number">#606366</color>
+    <color name="editor_current_line">#323232</color>
+    <color name="editor_selection">#214283</color>
+    <color name="editor_gutter">#313335</color>
+
+    <!-- Terminal Colors -->
+    <color name="terminal_background">#1E1E1E</color>
+    <color name="terminal_text">#CCCCCC</color>
+    <color name="terminal_cursor">#FFFFFF</color>
+    <color name="terminal_green">#4EC9B0</color>
+    <color name="terminal_red">#F44747</color>
+    <color name="terminal_yellow">#DCDCAA</color>
+
+    <!-- UI Colors -->
+    <color name="toolbar_background">#3C3F41</color>
+    <color name="sidebar_background">#313335</color>
+    <color name="tab_active">#4E5254</color>
+    <color name="tab_inactive">#3C3F41</color>
+    <color name="status_bar">#3C3F41</color>
+    <color name="accent_green">#3DDC84</color>
+    <color name="accent_blue">#4FC3F7</color>
+
+    <!-- Build Output -->
+    <color name="build_success">#6A8759</color>
+    <color name="build_error">#FF6B68</color>
+    <color name="build_warning">#BBB529</color>
+    <color name="build_info">#A9B7C6</color>
+</resources>
